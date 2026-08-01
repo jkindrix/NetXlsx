@@ -44,7 +44,7 @@
 
   <ItemGroup Label="BuildAndPackaging">
     <PackageVersion Include="MinVer" Version="7.0.0" />
-    <PackageVersion Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="3.3.4" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="5.6.0" />
     <!-- Source Link: no package needed — Microsoft.SourceLink.GitHub ships
          inside the .NET 8+ SDK, activated by the PublishRepositoryUrl /
          EmbedUntrackedSources / RepositoryUrl flags already set in
@@ -92,8 +92,8 @@
          '5.3.0.0' of the compiler, which is newer than the currently
          running version '4.14.0.0'"). Stays on 4.14.0 (latest 4.x stable)
          until we adopt .NET 10 as the minimum SDK. -->
-    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="4.14.0" />
-    <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.3.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.6.0" />
+    <PackageVersion Include="Microsoft.CodeAnalysis.Analyzers" Version="5.6.0" />
   </ItemGroup>
 
 </Project>
