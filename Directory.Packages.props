@@ -82,7 +82,7 @@
              reproducible. No advisories on either pin at adoption
              (2026-06-18); both held at the latest stable. -->
     <PackageVersion Include="SpreadCheetah" Version="1.27.0" />
-    <PackageVersion Include="ClosedXML" Version="0.105.0" />
+    <PackageVersion Include="ClosedXML" Version="0.105.1" />
   </ItemGroup>
 
   <ItemGroup Label="SourceGenAndAnalyzers">
